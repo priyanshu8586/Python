@@ -1,1 +1,1 @@
-st = "hello  konnichiwa "
+st = "hello  konnichiwa mina san "

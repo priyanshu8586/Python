@@ -1,2 +1,3 @@
 f=open("file.txt")
-print(f.read)
+print(f.read())
+f.close

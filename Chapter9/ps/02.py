@@ -56,5 +56,6 @@ while True:
       if(score != ""):
         score=score
 
-  with open("score.txt","w") as f 
+  with open("score.txt","w") as f :
+    f.wri
 game()

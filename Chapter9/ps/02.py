@@ -1,4 +1,5 @@
 import random
 
 def game():
-  print
+  choices = {1: "Rock", 2: "Paper", 3: "Scissors"}
+  

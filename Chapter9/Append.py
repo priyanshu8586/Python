@@ -1,2 +1,2 @@
 st = "hello  konnichiwa mina san "
-f
+file=open()

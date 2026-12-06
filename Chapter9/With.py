@@ -1,3 +1,5 @@
 f=open("file.txt")
 print(f.read())
-f.close
+f.close()
+
+#

@@ -1,4 +1,4 @@
-import rande
+import random
 
 def game():
-  
+  print

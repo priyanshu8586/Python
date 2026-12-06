@@ -1,6 +1,6 @@
 f=open("Poem.txt") 
-filef.read()
-if ("twinkle" in f):
+file=f.read()
+if ("twinkle" in file):
   print("This twinkle word is present in the pome ")
 
 else:

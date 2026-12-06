@@ -1,5 +1,5 @@
 f=open(Poem.txt)
 f.read()
 if ("twinkel" in f):
-  print("")
+  print("This word is ")
 f.close()

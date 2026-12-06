@@ -1,1 +1,1 @@
-f=open()
+f=open("file.txt")

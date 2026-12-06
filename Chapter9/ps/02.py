@@ -45,3 +45,9 @@ while True:
         computer_score += 1
 
     print(f"Score -> Player: {player_score} | Computer: {computer_score}")
+
+
+  if player_score == WIN_SCORE or computer_score == WIN_SCORE:
+        print(f"\nSomeone reached {WIN_SCORE} points. Game over!")
+        break
+  

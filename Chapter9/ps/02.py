@@ -54,5 +54,5 @@ while True:
     with open("score.txt") as f:
       score=f.read()
       if(score != ""):
-        
+        score
 game()

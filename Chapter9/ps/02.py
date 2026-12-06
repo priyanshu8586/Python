@@ -50,3 +50,4 @@ while True:
   if player_score == WIN_SCORE or computer_score == WIN_SCORE:
         print(f"\nSomeone reached {WIN_SCORE} points. Game over!")
         break
+game()

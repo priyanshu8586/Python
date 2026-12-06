@@ -51,5 +51,5 @@ while True:
         print(f"\nSomeone reached {WIN_SCORE} points. Game over!")
         break
 
-    with open
+    with open(scor)
 game()

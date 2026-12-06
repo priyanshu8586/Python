@@ -1,1 +1,1 @@
-f=open(Pome)
+f=open(Poem.txt)

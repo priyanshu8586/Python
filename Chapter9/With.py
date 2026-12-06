@@ -7,4 +7,4 @@ f.close()
 with open("file.txt") as f:
   print(f.read())
 
-#you don
+#you dont have to explici

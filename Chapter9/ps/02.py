@@ -52,5 +52,5 @@ while True:
         break
 
     with open("score.txt") as f:
-      score
+      score=f.read()
 game()

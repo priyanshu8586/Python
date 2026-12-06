@@ -1,1 +1,1 @@
-f
+f=open(Pome)

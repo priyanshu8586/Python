@@ -57,5 +57,7 @@ while True:
         score=score
 
   with open("score.txt","w") as f :
-    f.write(sc)
+    f.write(score)
+
+    
 game()

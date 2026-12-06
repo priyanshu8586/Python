@@ -1,4 +1,4 @@
-
+import rande
 
 def game():
   

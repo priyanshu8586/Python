@@ -55,5 +55,6 @@ while True:
       score=f.read()
       if(score != ""):
         score=score
-        
+
+    
 game()

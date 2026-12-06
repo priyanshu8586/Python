@@ -56,5 +56,5 @@ while True:
       if(score != ""):
         score=score
 
-    
+  
 game()

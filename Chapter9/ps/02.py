@@ -7,33 +7,7 @@ def game():
 
   WIN_SCORE = int(input("Set the winig score :"))
 
-  player_score = 0
-computer_score = 0
 
-print("=== Rock Paper Scissors ===")
-print("1 = Rock")
-print("2 = Paper")
-print("3 = Scissors")
-print("0 = Quit")
-
-while True:
-    try:
-        player = int(input("\nEnter your number: "))
-    except ValueError:
-        print("Please enter a number only.")
-        continue
-
-    if player == 0:
-        print("Thanks for playing!")
-        break
-
-    if player not in choices:
-        print("Invalid number. Use 1, 2, 3 or 0 ")
-        continue
-
-    computer = random.randint(1, 3)
-    print(f"You chose: {choices[player]}")
-    print(f"Computer chose: {choices[computer]}")
 
     if player == computer:
         print("It's a tie!")

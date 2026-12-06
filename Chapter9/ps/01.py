@@ -1,4 +1,4 @@
 f=open(Poem.txt)
 f.read()
-if ("twinkel")
+if ("twinkel" in f)
 f.close()

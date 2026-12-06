@@ -1,2 +1,2 @@
-"filest = "hello  konnichiwa mina san "
-file=open()
+st = "hello  konnichiwa mina san "
+file=open

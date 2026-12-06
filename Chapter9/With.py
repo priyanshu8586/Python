@@ -4,4 +4,4 @@ f.close()
 
 #the same can be written using with statement like this 
 
-with open()
+with open("file.txt")

@@ -18,4 +18,4 @@ def game():
             f.write(str(score))
 
     return score
-game()  
+game()

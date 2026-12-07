@@ -1,3 +1,5 @@
 import random 
 
-def game
+def game:
+
+game()

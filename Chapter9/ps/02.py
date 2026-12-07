@@ -1,5 +1,5 @@
 import random 
 
 def game():
-  print
+  print("your are playing the game .. ")
 game()  

@@ -7,5 +7,4 @@ for line in log:
     print(f"yes it is present in {lines}")
     break
     lines+=1
-  else:
-  print(f"no it is not a present ")
+  else: print(f"no it is not a present ")

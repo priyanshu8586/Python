@@ -1,4 +1,4 @@
 def ganratetable(n):
   table=""
   for i in range (1,11):
-    table+=f"{n}x{i} = {}"
+    table+=f"{n}x{i} = {n}"

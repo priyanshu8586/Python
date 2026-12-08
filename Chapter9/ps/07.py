@@ -4,7 +4,7 @@ with open("log.txt","r") as f :
 lineno=1
 for line in lines:
   if("python" in line):
-    print(f"yes it is present. line no:{lineno}")
+    print(f"yes it is present. line no:{lines}")
     break
     lineno+=1
   

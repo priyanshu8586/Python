@@ -1,3 +1,3 @@
 def ganratetable(n):
   table=""
-  for i in range
+  for i in range ()

@@ -8,5 +8,5 @@ with open("log.txt","r") as f :
       break
       line+=1
 else:
-print(f"")
+print(f"no it is not ")
       

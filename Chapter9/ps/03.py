@@ -3,4 +3,4 @@ def ganratetable(n):
   for i in range (1,11):
     table+=f"{n}x{i} = {n*i}/n"
 
-    with open(f"{table/table_{n}.txt}")
+    with open(f"")

@@ -1,3 +1,3 @@
 word=input("Enter the name to #### : ")
 
-with opne("name.txt|","r")
+with opne("name.txt|","r") as f 

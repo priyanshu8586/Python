@@ -2,4 +2,6 @@ with open("log.txt","r") as f :
   log=f.read()
 
 if("python" in log):
-  print("yes it is a presant is ")
+  print("yes it is a presant in log ")
+
+e

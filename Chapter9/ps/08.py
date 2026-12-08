@@ -1,2 +1,2 @@
 with open("this.txt","r") as f :
-  copy
+  copy=f.read

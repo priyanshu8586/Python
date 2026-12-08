@@ -1,1 +1,1 @@
-word=input()
+word=input("Enter the upba")

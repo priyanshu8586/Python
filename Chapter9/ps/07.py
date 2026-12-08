@@ -6,6 +6,6 @@ for line in log:
   if("python" in line):
     print(f"yes it is present in {line}")
     break
-    line+=1
+    lines+=1
 else:
  print(f"no it is not a present ")

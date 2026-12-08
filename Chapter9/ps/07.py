@@ -1,7 +1,7 @@
 with open("log.txt","r") as f :
   log=f.readlines()
 
-line=1
+lines=1
 for line in log:
   if("python" in line):
     print(f"yes it is present in {line}")

@@ -7,4 +7,4 @@ def ganratetable(n):
       f.write(table)
 
 for i in range(2,21):
-  ganratetabl(i)
+  ganratetable(i)

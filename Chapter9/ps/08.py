@@ -1,4 +1,4 @@
 with open("this.txt","r") as f :
   copy=f.read()
 
-with open("this")
+with open("this_copy.txt")

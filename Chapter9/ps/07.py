@@ -5,4 +5,5 @@ with open("log.txt","r") as f :
   for line in log:
     if("python" in log ):
       print(f"yes it is present in {line}")
-      line
+      line+=1
+      bra

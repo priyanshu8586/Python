@@ -1,1 +1,1 @@
-with open("this.txt")
+with open("this.txt","r") as f 

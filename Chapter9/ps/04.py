@@ -1,1 +1,1 @@
-word=input("Enter the name to ")
+word=input("Enter the name to #### : ")

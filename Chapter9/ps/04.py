@@ -2,4 +2,5 @@ word=input("Enter the name to #### : ")
 
 with opne("name.txt|","r") as f :
   change=f.read()
-  
+
+changenew

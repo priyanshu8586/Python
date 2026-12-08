@@ -7,5 +7,5 @@ with open("log.txt","r") as f :
       print(f"yes it is present in {line}")
       break
       line+=1
-el
+else
       

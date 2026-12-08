@@ -1,1 +1,1 @@
-word=in
+word=input

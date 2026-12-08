@@ -2,5 +2,5 @@ with open("log.txt","r") as f :
   log=f.readlines()
 
   line=1
-  for line in lin
+  for line in lins
   

@@ -1,1 +1,1 @@
-with open("log.txt","r")
+with open("log.txt","r") as f 

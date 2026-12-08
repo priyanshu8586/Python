@@ -8,3 +8,4 @@ with open("log.txt","r") as f :
       break
       line+=1
       
+      

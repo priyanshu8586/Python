@@ -1,1 +1,2 @@
-def ganratetable(n)
+def ganratetable(n):
+  table=

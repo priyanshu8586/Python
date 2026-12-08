@@ -4,4 +4,4 @@ with open("log.txt","r") as f :
   line=1
   for line in log:
     if("python" in log ):
-      print(f"yes ")
+      print(f"yes it is present in ")

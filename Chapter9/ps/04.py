@@ -5,4 +5,5 @@ with opne("name.txt|","r") as f :
 
 changenew=change.replace(word,"##################")
 
-with open("name.txt","w"):
+with open("name.txt","w") as f :
+  

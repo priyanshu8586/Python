@@ -6,4 +6,3 @@ def ganratetable(n):
     with open(f"Table/table_{n}.txt","w") as f :
       f.write(table)
 
-      

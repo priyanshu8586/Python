@@ -4,3 +4,5 @@ with opne("name.txt|","r") as f :
   change=f.read()
 
 changenew=change.replace(word,"##################")
+
+with op

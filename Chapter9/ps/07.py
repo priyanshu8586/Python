@@ -9,5 +9,5 @@ with open("log.txt","r") as f :
       line+=1
 else:
 
-print(f"no it is not a present ")
+  print(f"no it is not a present ")
   

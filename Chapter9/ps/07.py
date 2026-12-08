@@ -1,5 +1,5 @@
 with open("log.txt","r") as f :
-log=f.readlines()
+  log=f.readlines()
 
 lines=1
 for line in log:

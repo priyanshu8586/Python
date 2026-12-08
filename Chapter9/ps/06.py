@@ -5,4 +5,4 @@ if("python" in log):
   print("yes it is a presant in log ")
 
 else:
-  print("no it is not ")
+  print("no it is not a ")

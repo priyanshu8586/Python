@@ -7,3 +7,4 @@ changenew=change.replace(word,"##################")
 
 with open("name.txt","w") as f :
   f.write
+  

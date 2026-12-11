@@ -8,3 +8,4 @@ def ganratetable(n):
 
 for i in range(2,21):
   ganratetable(i)
+  ganratetable(i)

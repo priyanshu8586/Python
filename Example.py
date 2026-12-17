@@ -3,3 +3,4 @@ def mull(n):
 		print(f"{n}x{i} = {n*i}")
 n = int(input("Enter your number : "))
 mull(n)
+print("hello")

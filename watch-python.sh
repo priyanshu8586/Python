@@ -6,7 +6,7 @@
 # =========================================
 
 GITHUB_USERNAME="priyanshu8586"
-REPO_DIR="$HOME/project/Python"
+REPO_DIR="$HOME/Python"
 BRANCH="main"
 COMMIT_MESSAGE="Added python"
 

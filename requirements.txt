@@ -1,0 +1,2 @@
+# Termux system dependency (install separately)
+inotify-tools
